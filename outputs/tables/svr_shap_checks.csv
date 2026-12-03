@@ -1,0 +1,12 @@
+check,value,limit,passed,detail,note
+fixed model reproduces the saved walk-forward forecast for 2022-01 (h = 1),0.0,1e-06,True,"fixed model 208.792983, saved walk-forward 208.7930 (first fold trained on the same 132 rows)","exploratory, approximate (KernelSHAP), outside H3"
+explained function equals SVRModel.predict on the 185 rows,0.0,1e-09,True,scaler + SVR + inverse target scaling,"exploratory, approximate (KernelSHAP), outside H3"
+integer-Month function equals the dummy pipeline on the 185 rows,0.0,1e-09,True,dummies rebuilt from Month inside the function,"exploratory, approximate (KernelSHAP), outside H3"
+grouped Month equals the integer-Month explanation (3 rows),0.0,1e-06,True,"rows 2018-06, 2022-06, 2025-04; base values 167.601037 and 167.601037","exploratory, approximate (KernelSHAP), outside H3"
+base value equals the mean prediction over the 132 training rows,2.842170943040401e-14,1e-09,True,base value 167.6010 USD million,"exploratory, approximate (KernelSHAP), outside H3"
+base value identical in every task,0.0,1e-09,True,48 tasks; base value 167.601037,"exploratory, approximate (KernelSHAP), outside H3"
+parallel equals serial: seed-42 values of the 3 check rows,0.0,1e-12,True,"worker processes against this process, same seeds and background","exploratory, approximate (KernelSHAP), outside H3"
+"local accuracy, seed 42 (185 rows)",1.4210854715202004e-14,0.001,True,"max |base + sum of SHAP - prediction|; training rows 1.42e-14, test rows 0.00e+00","exploratory, approximate (KernelSHAP), outside H3"
+"local accuracy, seed 1 (185 rows)",0.0,0.001,True,"max |base + sum of SHAP - prediction|; training rows 0.00e+00, test rows 0.00e+00","exploratory, approximate (KernelSHAP), outside H3"
+"local accuracy, seed 2 (185 rows)",2.842170943040401e-14,0.001,True,"max |base + sum of SHAP - prediction|; training rows 2.84e-14, test rows 0.00e+00","exploratory, approximate (KernelSHAP), outside H3"
+"local accuracy, seed 3 (185 rows)",2.842170943040401e-14,0.001,True,"max |base + sum of SHAP - prediction|; training rows 2.84e-14, test rows 0.00e+00","exploratory, approximate (KernelSHAP), outside H3"

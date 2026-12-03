@@ -1,0 +1,13 @@
+feature,rank_all_stable,rank_all_covid,rank_all_crisis,rank_all_recovery,rank_macro_stable,rank_macro_covid,rank_macro_crisis,rank_macro_recovery,mean_shap_stable,mean_shap_covid,mean_shap_crisis,mean_shap_recovery,group
+EXP_APP_US_lag1,1,1,1,1,,,,,5.311,-0.411,1.605,-1.240,target lag
+EXP_APP_US_lag12,2,2,2,2,,,,,1.420,2.846,5.121,-1.815,target lag
+US_CLOTHING_RETAIL,3,3,3,3,1.000,1.000,1.000,1.000,2.356,0.672,7.461,7.341,macro
+Month,4,4,4,4,,,,,0.184,0.386,-0.224,-0.314,calendar
+OIL_PRICE,5,6,5,5,2.000,2.000,2.000,2.000,-0.038,-0.523,2.603,1.910,macro
+EXP_APP_US_lag6,6,5,6,8,,,,,0.207,-0.922,0.838,-0.646,target lag
+EXP_APP_US_lag3,7,10,7,9,,,,,0.035,-0.189,-0.344,0.555,target lag
+INF,8,9,8,7,3.000,5.000,3.000,4.000,0.317,0.239,-0.674,1.593,macro
+US_EPU,9,7,9,6,4.000,3.000,4.000,3.000,0.235,-1.190,-0.489,-1.364,macro
+EX_RATE,10,8,10,10,5.000,4.000,5.000,5.000,-0.132,-1.079,-0.204,-0.451,macro
+D_COVID,11,11,11,11,,,,,0.000,0.000,0.000,0.000,dummy
+D_CRISIS,12,12,12,12,,,,,0.000,0.000,0.000,0.000,dummy

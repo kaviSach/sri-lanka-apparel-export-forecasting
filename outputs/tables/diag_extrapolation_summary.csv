@@ -1,0 +1,85 @@
+model,h,group,folds,MAE,MASE
+seasonal_naive,1,flagged: at least one predictor outside the training range,0,,
+seasonal_naive,1,unflagged,53,26.2085,1.0609
+seasonal_naive,1,actual target outside the training range,1,93.3300,3.9491
+seasonal_naive,1,actual target inside the training range,52,24.9177,1.0054
+seasonal_naive,3,flagged: at least one predictor outside the training range,0,,
+seasonal_naive,3,unflagged,53,26.2085,1.0677
+seasonal_naive,3,actual target outside the training range,2,64.5350,2.7484
+seasonal_naive,3,actual target inside the training range,51,24.7055,1.0018
+seasonal_naive,6,flagged: at least one predictor outside the training range,0,,
+seasonal_naive,6,unflagged,53,26.2085,1.0785
+seasonal_naive,6,actual target outside the training range,2,64.5350,2.7742
+seasonal_naive,6,actual target inside the training range,51,24.7055,1.0120
+elastic_net,1,flagged: at least one predictor outside the training range,36,18.9639,0.7670
+elastic_net,1,unflagged,17,14.9700,0.5984
+elastic_net,1,actual target outside the training range,1,31.7152,1.3420
+elastic_net,1,actual target inside the training range,52,17.4130,0.7009
+elastic_net,3,flagged: at least one predictor outside the training range,42,22.4212,0.9193
+elastic_net,3,unflagged,11,20.2816,0.8002
+elastic_net,3,actual target outside the training range,2,48.0888,2.0471
+elastic_net,3,actual target inside the training range,51,20.9531,0.8494
+elastic_net,6,flagged: at least one predictor outside the training range,43,20.3736,0.8403
+elastic_net,6,unflagged,10,24.7587,0.9740
+elastic_net,6,actual target outside the training range,2,48.0740,2.0626
+elastic_net,6,actual target inside the training range,51,20.1472,0.8186
+svr,1,flagged: at least one predictor outside the training range,36,18.0669,0.7288
+svr,1,unflagged,17,13.4422,0.5351
+svr,1,actual target outside the training range,1,30.9748,1.3106
+svr,1,actual target inside the training range,52,16.3067,0.6543
+svr,3,flagged: at least one predictor outside the training range,42,20.1131,0.8208
+svr,3,unflagged,11,20.4944,0.8068
+svr,3,actual target outside the training range,2,34.9648,1.4892
+svr,3,actual target inside the training range,51,19.6130,0.7916
+svr,6,flagged: at least one predictor outside the training range,43,22.0076,0.9049
+svr,6,unflagged,10,33.3579,1.3125
+svr,6,actual target outside the training range,2,64.8733,2.7815
+svr,6,actual target inside the training range,51,22.5521,0.9113
+random_forest,1,flagged: at least one predictor outside the training range,36,20.0521,0.8096
+random_forest,1,unflagged,17,14.8948,0.5953
+random_forest,1,actual target outside the training range,1,44.4818,1.8822
+random_forest,1,actual target inside the training range,52,17.8962,0.7189
+random_forest,3,flagged: at least one predictor outside the training range,42,24.0935,0.9841
+random_forest,3,unflagged,11,29.9578,1.1785
+random_forest,3,actual target outside the training range,2,61.1632,2.6046
+random_forest,3,actual target inside the training range,51,23.9046,0.9625
+random_forest,6,flagged: at least one predictor outside the training range,43,24.5165,1.0123
+random_forest,6,unflagged,10,35.4128,1.3957
+random_forest,6,actual target outside the training range,2,59.1803,2.5444
+random_forest,6,actual target inside the training range,51,25.2937,1.0274
+xgboost,1,flagged: at least one predictor outside the training range,36,20.2116,0.8156
+xgboost,1,unflagged,17,15.5778,0.6213
+xgboost,1,actual target outside the training range,1,43.6058,1.8451
+xgboost,1,actual target inside the training range,52,18.2468,0.7323
+xgboost,3,flagged: at least one predictor outside the training range,42,23.1190,0.9439
+xgboost,3,unflagged,11,28.7149,1.1304
+xgboost,3,actual target outside the training range,2,55.0312,2.3424
+xgboost,3,actual target inside the training range,51,23.0745,0.9293
+xgboost,6,flagged: at least one predictor outside the training range,43,26.0062,1.0756
+xgboost,6,unflagged,10,35.1990,1.3881
+xgboost,6,actual target outside the training range,2,53.6089,2.3050
+xgboost,6,actual target inside the training range,51,26.7262,1.0886
+random_forest_B,1,flagged: at least one predictor outside the training range,36,19.9878,0.8062
+random_forest_B,1,unflagged,17,14.4053,0.5750
+random_forest_B,1,actual target outside the training range,1,44.9449,1.9018
+random_forest_B,1,actual target inside the training range,52,17.6828,0.7095
+random_forest_B,3,flagged: at least one predictor outside the training range,42,23.6793,0.9689
+random_forest_B,3,unflagged,11,29.9144,1.1782
+random_forest_B,3,actual target outside the training range,2,63.1170,2.6884
+random_forest_B,3,actual target inside the training range,51,23.4775,0.9466
+random_forest_B,6,flagged: at least one predictor outside the training range,43,24.6718,1.0192
+random_forest_B,6,unflagged,10,35.2399,1.3890
+random_forest_B,6,actual target outside the training range,2,61.2553,2.6332
+random_forest_B,6,actual target inside the training range,51,25.3093,1.0284
+xgboost_B,1,flagged: at least one predictor outside the training range,36,20.7347,0.8389
+xgboost_B,1,unflagged,17,15.4982,0.6174
+xgboost_B,1,actual target outside the training range,1,45.0879,1.9078
+xgboost_B,1,actual target inside the training range,52,18.5544,0.7459
+xgboost_B,3,flagged: at least one predictor outside the training range,42,25.6845,1.0501
+xgboost_B,3,unflagged,11,28.9357,1.1378
+xgboost_B,3,actual target outside the training range,2,55.5614,2.3661
+xgboost_B,3,actual target inside the training range,51,25.2141,1.0174
+xgboost_B,6,flagged: at least one predictor outside the training range,43,26.4557,1.0942
+xgboost_B,6,unflagged,10,35.3598,1.3942
+xgboost_B,6,actual target outside the training range,2,54.7500,2.3537
+xgboost_B,6,actual target inside the training range,51,27.0920,1.1036

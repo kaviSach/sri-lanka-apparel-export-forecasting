@@ -1,0 +1,10 @@
+﻿model,h,subset,label,first,last,n,RMSE,MAE,MAPE,MASE
+seasonal_naive,1,overall,Overall (2022-01 to 2026-05),2022-01,2026-05,53,33.393,26.208,15.903,1.061
+seasonal_naive,1,regime: crisis,Crisis (2022–2023),2022-01,2023-12,24,45.289,40.675,24.295,1.661
+seasonal_naive,1,regime: recovery,Recovery (2024-01 to 2026-05),2024-01,2026-05,29,18.452,14.236,8.959,0.564
+seasonal_naive,3,overall,Overall (2022-01 to 2026-05),2022-01,2026-05,53,33.393,26.208,15.903,1.068
+seasonal_naive,3,regime: crisis,Crisis (2022–2023),2022-01,2023-12,24,45.289,40.675,24.295,1.679
+seasonal_naive,3,regime: recovery,Recovery (2024-01 to 2026-05),2024-01,2026-05,29,18.452,14.236,8.959,0.562
+seasonal_naive,6,overall,Overall (2022-01 to 2026-05),2022-01,2026-05,53,33.393,26.208,15.903,1.078
+seasonal_naive,6,regime: crisis,Crisis (2022–2023),2022-01,2023-12,24,45.289,40.675,24.295,1.706
+seasonal_naive,6,regime: recovery,Recovery (2024-01 to 2026-05),2024-01,2026-05,29,18.452,14.236,8.959,0.559

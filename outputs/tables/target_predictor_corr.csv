@@ -1,0 +1,10 @@
+predictor,role,window,r_lag0,r_h1,r_h3,r_h6,spearman_h1,r_yoy_h1,note
+EX_RATE,set A,2011-01 to 2021-12,0.366,0.371,0.378,0.367,0.497,-0.087,
+US_PCE,not a feature (collinear),2011-01 to 2021-12,0.511,0.483,0.439,0.474,0.571,0.406,
+US_CLOTHING_RETAIL,set A,2011-01 to 2021-12,0.614,0.507,0.244,0.417,0.639,0.408,
+US_EPU,set A,2011-01 to 2021-12,-0.161,-0.161,-0.063,-0.143,-0.026,-0.409,
+OIL_PRICE,set A,2011-01 to 2021-12,-0.354,-0.378,-0.391,-0.328,-0.374,0.232,
+INF,set A,2011-01 to 2021-12,-0.298,-0.330,-0.369,-0.348,-0.310,-0.119,
+TEXTILE_IMPORTS,set B,2011-01 to 2021-12,0.543,0.258,0.250,0.309,0.366,0.042,
+D_COVID,set A,2011-01 to 2021-12,-0.092,-0.073,0.065,0.040,-0.012,,
+D_CRISIS,set A,2011-01 to 2021-12,,,,,,,constant in the training window (all zero); undefined

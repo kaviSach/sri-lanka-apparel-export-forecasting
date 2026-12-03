@@ -1,0 +1,8 @@
+name,file,n_rows,max_abs_diff,tol,passed
+xgboost_insample,shap_xgboost_h1_insample.csv,132,2.643e-04,1.000e-03,True
+xgboost_test,shap_xgboost_h1_test.csv,53,2.284e-04,1.000e-03,True
+xgboost_B_insample,shap_xgboost_B_h1_insample.csv,132,2.235e-04,1.000e-03,True
+xgboost_B_test,shap_xgboost_B_h1_test.csv,53,2.297e-04,1.000e-03,True
+xgboost_oos,shap_xgboost_h1_oos.csv,53,2.038e-04,1.000e-03,True
+random_forest_insample,shap_random_forest_h1_insample.csv,132,4.263e-13,1.000e-03,True
+random_forest_test,shap_random_forest_h1_test.csv,53,2.558e-13,1.000e-03,True

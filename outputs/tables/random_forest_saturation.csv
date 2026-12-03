@@ -1,0 +1,7 @@
+model,h,n,n_at_train_min,n_at_train_max,tol,months_at_bound
+random_forest,1,53,0,0,0.01,
+random_forest,3,53,0,0,0.01,
+random_forest,6,53,0,0,0.01,
+random_forest_B,1,53,0,0,0.01,
+random_forest_B,3,53,0,0,0.01,
+random_forest_B,6,53,0,0,0.01,

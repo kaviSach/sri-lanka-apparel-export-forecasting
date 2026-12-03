@@ -1,0 +1,22 @@
+question,h,model,comparison,MASE_model,MASE_other,MASE_lower,p_value,answer
+RQ1 beats the seasonal naive?,1,elastic_net,vs seasonal naive,0.712947,1.060929,True,0.002607,"yes, significant"
+RQ1 beats the seasonal naive?,1,svr,vs seasonal naive,0.666643,1.060929,True,0.001801,"yes, significant"
+RQ1 beats the seasonal naive?,1,random_forest,vs seasonal naive,0.740879,1.060929,True,0.004505,"yes, significant"
+RQ1 beats the seasonal naive?,1,xgboost,vs seasonal naive,0.753286,1.060929,True,0.005398,"yes, significant"
+RQ1 beats the seasonal naive?,3,elastic_net,vs seasonal naive,0.894597,1.067710,True,0.208108,"yes, not significant"
+RQ1 beats the seasonal naive?,3,svr,vs seasonal naive,0.817925,1.067710,True,0.141795,"yes, not significant"
+RQ1 beats the seasonal naive?,3,random_forest,vs seasonal naive,1.024478,1.067710,True,0.517090,"yes, not significant"
+RQ1 beats the seasonal naive?,3,xgboost,vs seasonal naive,0.982580,1.067710,True,0.327274,"yes, not significant"
+RQ1 beats the seasonal naive?,6,elastic_net,vs seasonal naive,0.865560,1.078493,True,0.235791,"yes, not significant"
+RQ1 beats the seasonal naive?,6,svr,vs seasonal naive,0.981842,1.078493,True,0.544186,"yes, not significant"
+RQ1 beats the seasonal naive?,6,random_forest,vs seasonal naive,1.084648,1.078493,False,0.818426,no
+RQ1 beats the seasonal naive?,6,xgboost,vs seasonal naive,1.134540,1.078493,False,0.930506,no
+RQ2 most accurate ML model,1,svr,lowest overall MASE among the four,0.666643,0.712947,True,,SVR (runner-up ElasticNet); significantly better than: XGBoost
+RQ2 most accurate ML model,3,svr,lowest overall MASE among the four,0.817925,0.894597,True,,SVR (runner-up ElasticNet); significantly better than: none
+RQ2 most accurate ML model,6,elastic_net,lowest overall MASE among the four,0.865560,0.981842,True,,ElasticNet (runner-up SVR); significantly better than: none
+RQ3 textile imports (set B) help?,1,random_forest_B,vs random_forest (set A),0.732041,0.740879,True,0.513526,"slightly, not significant"
+RQ3 textile imports (set B) help?,1,xgboost_B,vs xgboost (set A),0.767843,0.753286,False,0.773465,no
+RQ3 textile imports (set B) help?,3,random_forest_B,vs random_forest (set A),1.012299,1.024478,True,0.999971,"slightly, not significant"
+RQ3 textile imports (set B) help?,3,xgboost_B,vs xgboost (set A),1.068297,0.982580,False,0.053709,no
+RQ3 textile imports (set B) help?,6,random_forest_B,vs random_forest (set A),1.088951,1.084648,False,0.351421,no
+RQ3 textile imports (set B) help?,6,xgboost_B,vs xgboost (set A),1.150783,1.134540,False,0.074883,no

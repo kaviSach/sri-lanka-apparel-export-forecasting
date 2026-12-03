@@ -1,0 +1,22 @@
+﻿model,label,family,h,n,RMSE,MAE,MAPE,MASE
+seasonal_naive,Seasonal naive (benchmark),benchmark,1,53,33.392946,26.208491,15.903256,1.060929
+seasonal_naive,Seasonal naive (benchmark),benchmark,3,53,33.392946,26.208491,15.903256,1.067710
+seasonal_naive,Seasonal naive (benchmark),benchmark,6,53,33.392946,26.208491,15.903256,1.078493
+elastic_net,ElasticNet,linear (regularised),1,53,21.301029,17.682853,11.149222,0.712947
+elastic_net,ElasticNet,linear (regularised),3,53,27.191134,21.977136,13.551391,0.894597
+elastic_net,ElasticNet,linear (regularised),6,53,27.484895,21.201008,13.252483,0.865560
+svr,SVR,kernel,1,53,20.098960,16.583504,10.300221,0.666643
+svr,SVR,kernel,3,53,25.099845,20.192277,12.553879,0.817925
+svr,SVR,kernel,6,53,29.340587,24.149155,14.776600,0.981842
+random_forest,Random Forest,tree ensemble (bagging),1,53,22.699565,18.397855,11.568504,0.740879
+random_forest,Random Forest,tree ensemble (bagging),3,53,31.205350,25.310587,16.082746,1.024478
+random_forest,Random Forest,tree ensemble (bagging),6,53,32.860342,26.572430,16.984040,1.084648
+xgboost,XGBoost,tree ensemble (boosting),1,53,23.137501,18.725277,11.773898,0.753286
+xgboost,XGBoost,tree ensemble (boosting),3,53,29.430582,24.280409,15.353644,0.982580
+xgboost,XGBoost,tree ensemble (boosting),6,53,33.175099,27.740662,17.622085,1.134540
+random_forest_B,Random Forest + textile imports,tree ensemble (bagging),1,53,22.461410,18.197170,11.476939,0.732041
+random_forest_B,Random Forest + textile imports,tree ensemble (bagging),3,53,31.205325,24.973360,15.819794,1.012299
+random_forest_B,Random Forest + textile imports,tree ensemble (bagging),6,53,33.017005,26.665796,17.012297,1.088951
+xgboost_B,XGBoost + textile imports,tree ensemble (boosting),1,53,23.320730,19.055040,11.990299,0.767843
+xgboost_B,XGBoost + textile imports,tree ensemble (boosting),3,53,32.339893,26.359304,16.564634,1.068297
+xgboost_B,XGBoost + textile imports,tree ensemble (boosting),6,53,33.504038,28.135732,17.838701,1.150783

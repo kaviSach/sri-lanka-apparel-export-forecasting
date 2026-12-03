@@ -1,0 +1,10 @@
+﻿model,h,subset,label,first,last,n,RMSE,MAE,MAPE,MASE
+elastic_net,1,overall,Overall (2022-01 to 2026-05),2022-01,2026-05,53,21.301,17.683,11.149,0.713
+elastic_net,1,regime: crisis,Crisis (2022–2023),2022-01,2023-12,24,25.041,21.524,13.250,0.877
+elastic_net,1,regime: recovery,Recovery (2024-01 to 2026-05),2024-01,2026-05,29,17.615,14.504,9.411,0.577
+elastic_net,3,overall,Overall (2022-01 to 2026-05),2022-01,2026-05,53,27.191,21.977,13.551,0.895
+elastic_net,3,regime: crisis,Crisis (2022–2023),2022-01,2023-12,24,34.562,29.921,17.880,1.239
+elastic_net,3,regime: recovery,Recovery (2024-01 to 2026-05),2024-01,2026-05,29,19.044,15.403,9.969,0.609
+elastic_net,6,overall,Overall (2022-01 to 2026-05),2022-01,2026-05,53,27.485,21.201,13.252,0.866
+elastic_net,6,regime: crisis,Crisis (2022–2023),2022-01,2023-12,24,33.727,27.061,16.161,1.135
+elastic_net,6,regime: recovery,Recovery (2024-01 to 2026-05),2024-01,2026-05,29,20.957,16.351,10.846,0.643

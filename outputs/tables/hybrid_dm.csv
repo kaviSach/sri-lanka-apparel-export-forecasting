@@ -1,0 +1,7 @@
+h,candidate,benchmark,n,loss,MASE_candidate,MASE_benchmark,MASE_lower,MAE_candidate,MAE_benchmark,MAE_diff_pct,mean_loss_diff,loss_diff_ci95_low,loss_diff_ci95_high,DM,DM_HLN,p_value,direction,significant_5pct,note
+1,hybrid,elastic_net,53,squared,0.688829,0.712947,True,17.132423,17.682853,-3.112788,16.716671,-73.517741,106.951082,0.375305,0.371748,0.711591,benchmark better,False,"exploratory, descriptive only"
+1,hybrid,xgboost,53,squared,0.688829,0.753286,True,17.132423,18.725277,-8.506439,-64.893433,-180.931599,51.144733,-1.132940,-1.122201,0.266932,candidate better,False,"exploratory, descriptive only"
+3,hybrid,elastic_net,53,squared,1.033938,0.894597,False,25.471321,21.977136,15.899182,243.324419,-1.184999,487.833838,2.095882,1.996922,0.051080,benchmark better,False,"exploratory, descriptive only"
+3,hybrid,xgboost,53,squared,1.033938,0.982580,False,25.471321,24.280409,4.904823,116.522996,-223.568753,456.614744,0.721593,0.687522,0.494809,benchmark better,False,"exploratory, descriptive only"
+6,hybrid,elastic_net,53,squared,0.917341,0.865560,False,22.441944,21.201008,5.853195,81.457296,-6.714913,169.629506,2.068595,1.853827,0.069440,benchmark better,False,"exploratory, descriptive only"
+6,hybrid,xgboost,53,squared,0.917341,1.134540,True,22.441944,27.740662,-19.100908,-263.710425,-750.735090,223.314239,-1.212421,-1.086544,0.282250,candidate better,False,"exploratory, descriptive only"

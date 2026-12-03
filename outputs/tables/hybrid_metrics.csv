@@ -1,0 +1,10 @@
+﻿model,h,subset,label,first,last,n,RMSE,MAE,MAPE,MASE
+hybrid,1,overall,Overall (2022-01 to 2026-05),2022-01,2026-05,53,21.690,17.132,10.739,0.689
+hybrid,1,regime: crisis,Crisis (2022–2023),2022-01,2023-12,24,26.077,20.781,12.782,0.846
+hybrid,1,regime: recovery,Recovery (2024-01 to 2026-05),2024-01,2026-05,29,17.234,14.113,9.048,0.559
+hybrid,3,overall,Overall (2022-01 to 2026-05),2022-01,2026-05,53,31.348,25.471,15.684,1.034
+hybrid,3,regime: crisis,Crisis (2022–2023),2022-01,2023-12,24,40.628,35.513,21.439,1.465
+hybrid,3,regime: recovery,Recovery (2024-01 to 2026-05),2024-01,2026-05,29,20.734,17.161,10.922,0.677
+hybrid,6,overall,Overall (2022-01 to 2026-05),2022-01,2026-05,53,28.929,22.442,13.871,0.917
+hybrid,6,regime: crisis,Crisis (2022–2023),2022-01,2023-12,24,35.934,28.891,17.254,1.214
+hybrid,6,regime: recovery,Recovery (2024-01 to 2026-05),2024-01,2026-05,29,21.467,17.105,11.072,0.672

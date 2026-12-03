@@ -1,0 +1,43 @@
+﻿model,label,h,regime,regime_label,n,RMSE,MAE,MAPE,MASE
+seasonal_naive,Seasonal naive (benchmark),1,crisis,Crisis (2022–2023),24,45.289072,40.675000,24.294561,1.660794
+seasonal_naive,Seasonal naive (benchmark),1,recovery,Recovery (2024-01 to 2026-05),29,18.451528,14.236207,8.958728,0.564489
+seasonal_naive,Seasonal naive (benchmark),3,crisis,Crisis (2022–2023),24,45.289072,40.675000,24.294561,1.678721
+seasonal_naive,Seasonal naive (benchmark),3,recovery,Recovery (2024-01 to 2026-05),29,18.451528,14.236207,8.958728,0.562047
+seasonal_naive,Seasonal naive (benchmark),6,crisis,Crisis (2022–2023),24,45.289072,40.675000,24.294561,1.705839
+seasonal_naive,Seasonal naive (benchmark),6,recovery,Recovery (2024-01 to 2026-05),29,18.451528,14.236207,8.958728,0.559311
+elastic_net,ElasticNet,1,crisis,Crisis (2022–2023),24,25.041040,21.524162,13.249727,0.877362
+elastic_net,ElasticNet,1,recovery,Recovery (2024-01 to 2026-05),29,17.615241,14.503838,9.410873,0.576879
+elastic_net,ElasticNet,3,crisis,Crisis (2022–2023),24,34.561543,29.920862,17.880408,1.239407
+elastic_net,ElasticNet,3,recovery,Recovery (2024-01 to 2026-05),29,19.044371,15.403017,9.968755,0.609237
+elastic_net,ElasticNet,6,crisis,Crisis (2022–2023),24,33.726885,27.060863,16.160842,1.135056
+elastic_net,ElasticNet,6,recovery,Recovery (2024-01 to 2026-05),29,20.957400,16.351472,10.845566,0.642529
+svr,SVR,1,crisis,Crisis (2022–2023),24,22.587370,18.769954,11.497601,0.763916
+svr,SVR,1,recovery,Recovery (2024-01 to 2026-05),29,17.778106,14.774028,9.309286,0.586142
+svr,SVR,3,crisis,Crisis (2022–2023),24,30.518685,25.442921,15.478110,1.048961
+svr,SVR,3,recovery,Recovery (2024-01 to 2026-05),29,19.508402,15.846917,10.133825,0.626723
+svr,SVR,6,crisis,Crisis (2022–2023),24,33.238035,28.306225,16.590133,1.186369
+svr,SVR,6,recovery,Recovery (2024-01 to 2026-05),29,25.671468,20.708821,13.275745,0.812579
+random_forest,Random Forest,1,crisis,Crisis (2022–2023),24,25.238943,20.141275,12.231491,0.821248
+random_forest,Random Forest,1,recovery,Recovery (2024-01 to 2026-05),29,20.359883,16.955024,11.019826,0.674368
+random_forest,Random Forest,3,crisis,Crisis (2022–2023),24,39.789208,34.458508,21.240477,1.418515
+random_forest,Random Forest,3,recovery,Recovery (2024-01 to 2026-05),29,21.666493,17.739893,11.814278,0.698379
+random_forest,Random Forest,6,crisis,Crisis (2022–2023),24,41.320321,36.471496,22.548951,1.524595
+random_forest,Random Forest,6,recovery,Recovery (2024-01 to 2026-05),29,23.673537,18.380100,12.378597,0.720554
+xgboost,XGBoost,1,crisis,Crisis (2022–2023),24,25.902057,21.017196,12.789619,0.857615
+xgboost,XGBoost,1,recovery,Recovery (2024-01 to 2026-05),29,20.570511,16.828517,10.933302,0.666944
+xgboost,XGBoost,3,crisis,Crisis (2022–2023),24,37.769825,33.759125,20.720262,1.387759
+xgboost,XGBoost,3,recovery,Recovery (2024-01 to 2026-05),29,20.059398,16.435955,10.912306,0.647260
+xgboost,XGBoost,6,crisis,Crisis (2022–2023),24,41.682792,38.011896,23.282322,1.593788
+xgboost,XGBoost,6,recovery,Recovery (2024-01 to 2026-05),29,23.948363,19.240331,12.937751,0.754473
+random_forest_B,Random Forest + textile imports,1,crisis,Crisis (2022–2023),24,24.533803,19.563246,11.895763,0.797620
+random_forest_B,Random Forest + textile imports,1,recovery,Recovery (2024-01 to 2026-05),29,20.589177,17.066624,11.130326,0.677768
+random_forest_B,Random Forest + textile imports,3,crisis,Crisis (2022–2023),24,40.415339,34.808525,21.360714,1.434451
+random_forest_B,Random Forest + textile imports,3,recovery,Recovery (2024-01 to 2026-05),29,20.685111,16.833914,11.234205,0.662933
+random_forest_B,Random Forest + textile imports,6,crisis,Crisis (2022–2023),24,41.741163,36.942342,22.779898,1.544432
+random_forest_B,Random Forest + textile imports,6,recovery,Recovery (2024-01 to 2026-05),29,23.459948,18.161069,12.239111,0.712002
+xgboost_B,XGBoost + textile imports,1,crisis,Crisis (2022–2023),24,26.749495,21.946504,13.349464,0.896419
+xgboost_B,XGBoost + textile imports,1,recovery,Recovery (2024-01 to 2026-05),29,20.044382,16.662103,10.865474,0.661435
+xgboost_B,XGBoost + textile imports,3,crisis,Crisis (2022–2023),24,42.635849,38.656158,23.790351,1.589217
+xgboost_B,XGBoost + textile imports,3,recovery,Recovery (2024-01 to 2026-05),29,20.174640,16.182597,10.584731,0.637190
+xgboost_B,XGBoost + textile imports,6,crisis,Crisis (2022–2023),24,42.020106,38.360517,23.451334,1.609228
+xgboost_B,XGBoost + textile imports,6,recovery,Recovery (2024-01 to 2026-05),29,24.294916,19.673841,13.193764,0.771380

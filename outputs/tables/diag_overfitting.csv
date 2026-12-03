@@ -1,0 +1,19 @@
+﻿model,label,feature_set,h,n_folds,train_MAE_mean,train_MAE_min,train_MAE_max,train_RMSE_mean,validation_MAE,test_MAE,test_RMSE,ratio_test_over_train_MAE,ratio_test_over_validation_MAE,final_model_train_MAE,final_model_train_RMSE,final_model_source,max_abs_refit_diff_rounded4,note
+elastic_net,ElasticNet,A,1,53,13.9587,12.9096,14.3560,18.6819,17.6142,17.6829,21.3010,1.2668,1.0039,12.9911,17.9462,refit with the frozen settings and seed,0.0000,Diagnostic only; added after results
+elastic_net,ElasticNet,A,3,53,16.1399,15.1011,16.6077,22.5379,22.2652,21.9771,27.1911,1.3617,0.9871,15.1408,22.0178,refit with the frozen settings and seed,0.0000,Diagnostic only; added after results
+elastic_net,ElasticNet,A,6,53,14.8806,14.5106,15.1298,20.6539,21.4064,21.2010,27.4849,1.4247,0.9904,14.6297,20.8080,refit with the frozen settings and seed,0.0000,Diagnostic only; added after results
+svr,SVR,A,1,53,10.1821,9.5886,10.6080,16.3827,17.5890,16.5835,20.0990,1.6287,0.9428,9.6925,16.0768,refit with the frozen settings and seed,0.0000,Diagnostic only; added after results
+svr,SVR,A,3,53,14.1345,13.3044,14.6559,21.6125,22.7542,20.1923,25.0998,1.4286,0.8874,13.4154,21.7575,refit with the frozen settings and seed,0.0000,Diagnostic only; added after results
+svr,SVR,A,6,53,8.3417,7.6483,8.7825,16.9188,21.4420,24.1492,29.3406,2.8950,1.1263,7.8961,16.7256,refit with the frozen settings and seed,0.0000,Diagnostic only; added after results
+random_forest,Random Forest,A,1,53,7.1227,6.8171,7.3721,10.3209,19.6624,18.3979,22.6996,2.5830,0.9357,6.9694,10.3000,saved model file (refit identical),0.0000,Diagnostic only; added after results
+random_forest,Random Forest,A,3,53,7.9246,7.4683,8.3707,11.9032,23.4326,25.3106,31.2054,3.1939,1.0801,7.6284,11.5166,refit with the frozen settings and seed,0.0000,Diagnostic only; added after results
+random_forest,Random Forest,A,6,53,9.5124,9.1793,9.9095,14.2795,20.5380,26.5724,32.8603,2.7934,1.2938,9.4511,14.1033,refit with the frozen settings and seed,0.0000,Diagnostic only; added after results
+random_forest_B,Random Forest + textile imports,B,1,53,7.4277,7.0139,7.6291,10.6400,20.3259,18.1972,22.4614,2.4499,0.8953,7.0139,10.3378,refit with the frozen settings and seed,0.0000,Diagnostic only; added after results
+random_forest_B,Random Forest + textile imports,B,3,53,11.7024,10.4335,12.5663,15.9584,23.4254,24.9734,31.2053,2.1340,1.0661,10.7158,14.4291,refit with the frozen settings and seed,0.0000,Diagnostic only; added after results
+random_forest_B,Random Forest + textile imports,B,6,53,9.4147,9.0751,9.7493,14.2248,20.5348,26.6658,33.0170,2.8323,1.2986,9.3814,14.0742,refit with the frozen settings and seed,0.0000,Diagnostic only; added after results
+xgboost,XGBoost,A,1,53,7.9937,7.2370,8.6765,10.9890,19.7343,18.7253,23.1375,2.3425,0.9489,7.2370,9.9087,saved model file (refit identical),0.0000,Diagnostic only; added after results
+xgboost,XGBoost,A,3,53,12.1045,11.1665,12.7221,16.3988,23.6647,24.2804,29.4306,2.0059,1.0260,11.2247,14.7131,refit with the frozen settings and seed,0.0000,Diagnostic only; added after results
+xgboost,XGBoost,A,6,53,11.8959,10.6849,12.7817,16.5759,20.2139,27.7407,33.1751,2.3319,1.3724,11.1639,15.3917,refit with the frozen settings and seed,0.0000,Diagnostic only; added after results
+xgboost_B,XGBoost + textile imports,B,1,53,5.7433,5.3546,6.0554,8.3380,19.9824,19.0550,23.3207,3.3178,0.9536,5.3546,8.1224,saved model file (refit identical),0.0000,Diagnostic only; added after results
+xgboost_B,XGBoost + textile imports,B,3,53,10.7902,9.6966,11.4645,14.8967,23.7253,26.3593,32.3399,2.4429,1.1110,10.1261,13.7809,refit with the frozen settings and seed,0.0000,Diagnostic only; added after results
+xgboost_B,XGBoost + textile imports,B,6,53,11.8835,10.6308,12.6596,16.5683,20.3915,28.1357,33.5040,2.3676,1.3798,11.2549,15.4663,refit with the frozen settings and seed,0.0000,Diagnostic only; added after results

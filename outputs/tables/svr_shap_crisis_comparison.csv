@@ -1,0 +1,13 @@
+feature,group,svr_mean_abs_shap,svr_mean_shap,svr_rank_all,svr_rank_macro,xgboost_mean_abs_shap,xgboost_mean_shap,xgboost_rank_all,xgboost_rank_macro,random_forest_mean_abs_shap,random_forest_mean_shap,random_forest_rank_all,random_forest_rank_macro,note
+INF,macro,23.7851,-23.5789,1,1.0000,0.9781,-0.6744,8,3.0000,0.5723,-0.1968,10,5.0000,"SVR: exploratory, approximate (KernelSHAP), outside H3; XGBoost and Random Forest: TreeSHAP, saved tables of notebook 08"
+EX_RATE,macro,15.9893,15.9893,2,2.0000,0.3279,-0.2036,10,5.0000,0.9993,-0.9993,8,3.0000,"SVR: exploratory, approximate (KernelSHAP), outside H3; XGBoost and Random Forest: TreeSHAP, saved tables of notebook 08"
+EXP_APP_US_lag1,target lag,6.8002,1.7455,3,,13.1360,1.6053,1,,16.8191,1.4755,1,,"SVR: exploratory, approximate (KernelSHAP), outside H3; XGBoost and Random Forest: TreeSHAP, saved tables of notebook 08"
+Month,calendar,6.4184,-0.2222,4,,3.1333,-0.2242,4,,2.3874,-0.6050,4,,"SVR: exploratory, approximate (KernelSHAP), outside H3; XGBoost and Random Forest: TreeSHAP, saved tables of notebook 08"
+US_CLOTHING_RETAIL,macro,5.8023,5.8023,5,3.0000,7.4613,7.4613,3,1.0000,8.5915,8.5915,2,1.0000,"SVR: exploratory, approximate (KernelSHAP), outside H3; XGBoost and Random Forest: TreeSHAP, saved tables of notebook 08"
+EXP_APP_US_lag6,target lag,3.5518,2.3918,6,,1.9115,0.8382,6,,1.4785,1.1135,7,,"SVR: exploratory, approximate (KernelSHAP), outside H3; XGBoost and Random Forest: TreeSHAP, saved tables of notebook 08"
+EXP_APP_US_lag3,target lag,2.9832,1.5478,7,,1.0888,-0.3443,7,,1.6389,-1.2434,6,,"SVR: exploratory, approximate (KernelSHAP), outside H3; XGBoost and Random Forest: TreeSHAP, saved tables of notebook 08"
+US_EPU,macro,1.0345,-0.2406,8,4.0000,0.7719,-0.4893,9,4.0000,0.8166,-0.2582,9,4.0000,"SVR: exploratory, approximate (KernelSHAP), outside H3; XGBoost and Random Forest: TreeSHAP, saved tables of notebook 08"
+OIL_PRICE,macro,0.9637,-0.8788,9,5.0000,2.6033,2.6033,5,2.0000,1.8605,1.8605,5,2.0000,"SVR: exploratory, approximate (KernelSHAP), outside H3; XGBoost and Random Forest: TreeSHAP, saved tables of notebook 08"
+EXP_APP_US_lag12,target lag,0.4243,0.3254,10,,8.3081,5.1212,2,,5.7100,3.3406,3,,"SVR: exploratory, approximate (KernelSHAP), outside H3; XGBoost and Random Forest: TreeSHAP, saved tables of notebook 08"
+D_COVID,dummy,0.3210,-0.1941,11,,0.0000,0.0000,11,,0.0164,0.0148,11,,"SVR: exploratory, approximate (KernelSHAP), outside H3; XGBoost and Random Forest: TreeSHAP, saved tables of notebook 08"
+D_CRISIS,dummy,0.0699,-0.0697,12,,0.0000,0.0000,12,,0.0000,0.0000,12,,"SVR: exploratory, approximate (KernelSHAP), outside H3; XGBoost and Random Forest: TreeSHAP, saved tables of notebook 08"

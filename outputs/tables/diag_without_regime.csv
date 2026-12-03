@@ -1,0 +1,43 @@
+﻿model,h,excluded,n,RMSE,MAE,MAPE,MASE,note
+seasonal_naive,1,Crisis (2022–2023),29,18.452,14.236,8.959,0.564,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+seasonal_naive,3,Crisis (2022–2023),29,18.452,14.236,8.959,0.562,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+seasonal_naive,6,Crisis (2022–2023),29,18.452,14.236,8.959,0.559,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+seasonal_naive,1,Recovery (2024-01 to 2026-05),24,45.289,40.675,24.295,1.661,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+seasonal_naive,3,Recovery (2024-01 to 2026-05),24,45.289,40.675,24.295,1.679,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+seasonal_naive,6,Recovery (2024-01 to 2026-05),24,45.289,40.675,24.295,1.706,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+elastic_net,1,Crisis (2022–2023),29,17.615,14.504,9.411,0.577,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+elastic_net,3,Crisis (2022–2023),29,19.044,15.403,9.969,0.609,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+elastic_net,6,Crisis (2022–2023),29,20.957,16.351,10.846,0.643,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+elastic_net,1,Recovery (2024-01 to 2026-05),24,25.041,21.524,13.250,0.877,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+elastic_net,3,Recovery (2024-01 to 2026-05),24,34.562,29.921,17.880,1.239,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+elastic_net,6,Recovery (2024-01 to 2026-05),24,33.727,27.061,16.161,1.135,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+svr,1,Crisis (2022–2023),29,17.778,14.774,9.309,0.586,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+svr,3,Crisis (2022–2023),29,19.508,15.847,10.134,0.627,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+svr,6,Crisis (2022–2023),29,25.671,20.709,13.276,0.813,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+svr,1,Recovery (2024-01 to 2026-05),24,22.587,18.770,11.498,0.764,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+svr,3,Recovery (2024-01 to 2026-05),24,30.519,25.443,15.478,1.049,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+svr,6,Recovery (2024-01 to 2026-05),24,33.238,28.306,16.590,1.186,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+random_forest,1,Crisis (2022–2023),29,20.360,16.955,11.020,0.674,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+random_forest,3,Crisis (2022–2023),29,21.666,17.740,11.814,0.698,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+random_forest,6,Crisis (2022–2023),29,23.674,18.380,12.379,0.721,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+random_forest,1,Recovery (2024-01 to 2026-05),24,25.239,20.141,12.231,0.821,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+random_forest,3,Recovery (2024-01 to 2026-05),24,39.789,34.459,21.240,1.419,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+random_forest,6,Recovery (2024-01 to 2026-05),24,41.320,36.471,22.549,1.525,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+xgboost,1,Crisis (2022–2023),29,20.571,16.829,10.933,0.667,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+xgboost,3,Crisis (2022–2023),29,20.059,16.436,10.912,0.647,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+xgboost,6,Crisis (2022–2023),29,23.948,19.240,12.938,0.754,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+xgboost,1,Recovery (2024-01 to 2026-05),24,25.902,21.017,12.790,0.858,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+xgboost,3,Recovery (2024-01 to 2026-05),24,37.770,33.759,20.720,1.388,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+xgboost,6,Recovery (2024-01 to 2026-05),24,41.683,38.012,23.282,1.594,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+random_forest_B,1,Crisis (2022–2023),29,20.589,17.067,11.130,0.678,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+random_forest_B,3,Crisis (2022–2023),29,20.685,16.834,11.234,0.663,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+random_forest_B,6,Crisis (2022–2023),29,23.460,18.161,12.239,0.712,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+random_forest_B,1,Recovery (2024-01 to 2026-05),24,24.534,19.563,11.896,0.798,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+random_forest_B,3,Recovery (2024-01 to 2026-05),24,40.415,34.809,21.361,1.434,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+random_forest_B,6,Recovery (2024-01 to 2026-05),24,41.741,36.942,22.780,1.544,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+xgboost_B,1,Crisis (2022–2023),29,20.044,16.662,10.865,0.661,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+xgboost_B,3,Crisis (2022–2023),29,20.175,16.183,10.585,0.637,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+xgboost_B,6,Crisis (2022–2023),29,24.295,19.674,13.194,0.771,Sensitivity only: excludes the whole crisis regime; main results use all 53 months.
+xgboost_B,1,Recovery (2024-01 to 2026-05),24,26.749,21.947,13.349,0.896,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+xgboost_B,3,Recovery (2024-01 to 2026-05),24,42.636,38.656,23.790,1.589,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.
+xgboost_B,6,Recovery (2024-01 to 2026-05),24,42.020,38.361,23.451,1.609,Sensitivity only: excludes the whole recovery regime; main results use all 53 months.

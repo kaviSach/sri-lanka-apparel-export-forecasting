@@ -1,0 +1,7 @@
+model,h,n,n_at_train_min,n_at_train_max,tol,months_at_bound
+xgboost,1,53,0,0,0.01,
+xgboost,3,53,0,0,0.01,
+xgboost,6,53,0,0,0.01,
+xgboost_B,1,53,0,0,0.01,
+xgboost_B,3,53,0,1,0.01,2022-11
+xgboost_B,6,53,0,0,0.01,

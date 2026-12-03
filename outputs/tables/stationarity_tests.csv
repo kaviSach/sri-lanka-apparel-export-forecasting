@@ -1,0 +1,37 @@
+variable,transform,window,test,n,statistic,p_value,lags,stationary,joint_verdict,note
+EXP_APP_US,level,2011-01 to 2021-12,ADF,132,-1.6922,0.4351,12,no,non-stationary,H0: unit root; reject (p < 0.05) = stationary
+EXP_APP_US,level,2011-01 to 2021-12,KPSS,132,0.9921,0.0100,5,no,non-stationary,"H0: stationary; p-value bounded to [0.01, 0.10]"
+EXP_APP_US,first difference,2011-01 to 2021-12,ADF,131,-4.2588,0.0005,11,yes,stationary,H0: unit root; reject (p < 0.05) = stationary
+EXP_APP_US,first difference,2011-01 to 2021-12,KPSS,131,0.0591,0.1000,15,yes,stationary,"H0: stationary; p-value bounded to [0.01, 0.10]"
+LOG_EXP_APP_US,level,2011-01 to 2021-12,ADF,132,-6.0765,0.0000,0,yes,"conflict: ADF stationary, KPSS non-stationary",H0: unit root; reject (p < 0.05) = stationary
+LOG_EXP_APP_US,level,2011-01 to 2021-12,KPSS,132,0.7349,0.0104,5,no,"conflict: ADF stationary, KPSS non-stationary","H0: stationary; p-value bounded to [0.01, 0.10]"
+LOG_EXP_APP_US,first difference,2011-01 to 2021-12,ADF,131,-8.9984,0.0000,4,yes,stationary,H0: unit root; reject (p < 0.05) = stationary
+LOG_EXP_APP_US,first difference,2011-01 to 2021-12,KPSS,131,0.0963,0.1000,26,yes,stationary,"H0: stationary; p-value bounded to [0.01, 0.10]"
+EX_RATE,level,2011-01 to 2021-12,ADF,132,-0.0256,0.9564,1,no,non-stationary,H0: unit root; reject (p < 0.05) = stationary
+EX_RATE,level,2011-01 to 2021-12,KPSS,132,1.9034,0.0100,6,no,non-stationary,"H0: stationary; p-value bounded to [0.01, 0.10]"
+EX_RATE,first difference,2011-01 to 2021-12,ADF,131,-7.7097,0.0000,0,yes,stationary,H0: unit root; reject (p < 0.05) = stationary
+EX_RATE,first difference,2011-01 to 2021-12,KPSS,131,0.0919,0.1000,4,yes,stationary,"H0: stationary; p-value bounded to [0.01, 0.10]"
+US_PCE,level,2011-01 to 2021-12,ADF,132,0.8059,0.9917,2,no,non-stationary,H0: unit root; reject (p < 0.05) = stationary
+US_PCE,level,2011-01 to 2021-12,KPSS,132,1.9193,0.0100,6,no,non-stationary,"H0: stationary; p-value bounded to [0.01, 0.10]"
+US_PCE,first difference,2011-01 to 2021-12,ADF,131,-9.9128,0.0000,1,yes,stationary,H0: unit root; reject (p < 0.05) = stationary
+US_PCE,first difference,2011-01 to 2021-12,KPSS,131,0.1883,0.1000,5,yes,stationary,"H0: stationary; p-value bounded to [0.01, 0.10]"
+US_CLOTHING_RETAIL,level,2011-01 to 2021-12,ADF,132,-3.8727,0.0022,3,yes,stationary,H0: unit root; reject (p < 0.05) = stationary
+US_CLOTHING_RETAIL,level,2011-01 to 2021-12,KPSS,132,0.2573,0.1000,5,yes,stationary,"H0: stationary; p-value bounded to [0.01, 0.10]"
+US_CLOTHING_RETAIL,first difference,2011-01 to 2021-12,ADF,131,-7.1621,0.0000,4,yes,stationary,H0: unit root; reject (p < 0.05) = stationary
+US_CLOTHING_RETAIL,first difference,2011-01 to 2021-12,KPSS,131,0.0393,0.1000,6,yes,stationary,"H0: stationary; p-value bounded to [0.01, 0.10]"
+US_EPU,level,2011-01 to 2021-12,ADF,132,-2.4598,0.1256,4,no,non-stationary,H0: unit root; reject (p < 0.05) = stationary
+US_EPU,level,2011-01 to 2021-12,KPSS,132,0.7171,0.0120,6,no,non-stationary,"H0: stationary; p-value bounded to [0.01, 0.10]"
+US_EPU,first difference,2011-01 to 2021-12,ADF,131,-8.5334,0.0000,3,yes,stationary,H0: unit root; reject (p < 0.05) = stationary
+US_EPU,first difference,2011-01 to 2021-12,KPSS,131,0.0281,0.1000,4,yes,stationary,"H0: stationary; p-value bounded to [0.01, 0.10]"
+OIL_PRICE,level,2011-01 to 2021-12,ADF,132,-1.8260,0.3677,1,no,non-stationary,H0: unit root; reject (p < 0.05) = stationary
+OIL_PRICE,level,2011-01 to 2021-12,KPSS,132,1.2124,0.0100,6,no,non-stationary,"H0: stationary; p-value bounded to [0.01, 0.10]"
+OIL_PRICE,first difference,2011-01 to 2021-12,ADF,131,-7.6724,0.0000,2,yes,stationary,H0: unit root; reject (p < 0.05) = stationary
+OIL_PRICE,first difference,2011-01 to 2021-12,KPSS,131,0.0760,0.1000,1,yes,stationary,"H0: stationary; p-value bounded to [0.01, 0.10]"
+INF,level,2011-01 to 2021-12,ADF,132,-1.1012,0.7146,12,no,"conflict: ADF non-stationary, KPSS stationary",H0: unit root; reject (p < 0.05) = stationary
+INF,level,2011-01 to 2021-12,KPSS,132,0.3011,0.1000,6,yes,"conflict: ADF non-stationary, KPSS stationary","H0: stationary; p-value bounded to [0.01, 0.10]"
+INF,first difference,2011-01 to 2021-12,ADF,131,-3.5953,0.0059,11,yes,stationary,H0: unit root; reject (p < 0.05) = stationary
+INF,first difference,2011-01 to 2021-12,KPSS,131,0.2196,0.1000,0,yes,stationary,"H0: stationary; p-value bounded to [0.01, 0.10]"
+TEXTILE_IMPORTS,level,2011-01 to 2021-12,ADF,132,-3.1706,0.0217,1,yes,"conflict: ADF stationary, KPSS non-stationary",H0: unit root; reject (p < 0.05) = stationary
+TEXTILE_IMPORTS,level,2011-01 to 2021-12,KPSS,132,1.2536,0.0100,5,no,"conflict: ADF stationary, KPSS non-stationary","H0: stationary; p-value bounded to [0.01, 0.10]"
+TEXTILE_IMPORTS,first difference,2011-01 to 2021-12,ADF,131,-7.4789,0.0000,4,yes,stationary,H0: unit root; reject (p < 0.05) = stationary
+TEXTILE_IMPORTS,first difference,2011-01 to 2021-12,KPSS,131,0.1278,0.1000,11,yes,stationary,"H0: stationary; p-value bounded to [0.01, 0.10]"

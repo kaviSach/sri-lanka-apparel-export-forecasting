@@ -1,0 +1,10 @@
+﻿model,h,subset,label,first,last,n,RMSE,MAE,MAPE,MASE
+xgboost_B,1,overall,Overall (2022-01 to 2026-05),2022-01,2026-05,53,23.321,19.055,11.990,0.768
+xgboost_B,1,regime: crisis,Crisis (2022–2023),2022-01,2023-12,24,26.749,21.947,13.349,0.896
+xgboost_B,1,regime: recovery,Recovery (2024-01 to 2026-05),2024-01,2026-05,29,20.044,16.662,10.865,0.661
+xgboost_B,3,overall,Overall (2022-01 to 2026-05),2022-01,2026-05,53,32.340,26.359,16.565,1.068
+xgboost_B,3,regime: crisis,Crisis (2022–2023),2022-01,2023-12,24,42.636,38.656,23.790,1.589
+xgboost_B,3,regime: recovery,Recovery (2024-01 to 2026-05),2024-01,2026-05,29,20.175,16.183,10.585,0.637
+xgboost_B,6,overall,Overall (2022-01 to 2026-05),2022-01,2026-05,53,33.504,28.136,17.839,1.151
+xgboost_B,6,regime: crisis,Crisis (2022–2023),2022-01,2023-12,24,42.020,38.361,23.451,1.609
+xgboost_B,6,regime: recovery,Recovery (2024-01 to 2026-05),2024-01,2026-05,29,24.295,19.674,13.194,0.771

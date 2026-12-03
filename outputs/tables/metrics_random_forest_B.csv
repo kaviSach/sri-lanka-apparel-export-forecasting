@@ -1,0 +1,10 @@
+﻿model,h,subset,label,first,last,n,RMSE,MAE,MAPE,MASE
+random_forest_B,1,overall,Overall (2022-01 to 2026-05),2022-01,2026-05,53,22.461,18.197,11.477,0.732
+random_forest_B,1,regime: crisis,Crisis (2022–2023),2022-01,2023-12,24,24.534,19.563,11.896,0.798
+random_forest_B,1,regime: recovery,Recovery (2024-01 to 2026-05),2024-01,2026-05,29,20.589,17.067,11.130,0.678
+random_forest_B,3,overall,Overall (2022-01 to 2026-05),2022-01,2026-05,53,31.205,24.973,15.820,1.012
+random_forest_B,3,regime: crisis,Crisis (2022–2023),2022-01,2023-12,24,40.415,34.809,21.361,1.434
+random_forest_B,3,regime: recovery,Recovery (2024-01 to 2026-05),2024-01,2026-05,29,20.685,16.834,11.234,0.663
+random_forest_B,6,overall,Overall (2022-01 to 2026-05),2022-01,2026-05,53,33.017,26.666,17.012,1.089
+random_forest_B,6,regime: crisis,Crisis (2022–2023),2022-01,2023-12,24,41.741,36.942,22.780,1.544
+random_forest_B,6,regime: recovery,Recovery (2024-01 to 2026-05),2024-01,2026-05,29,23.460,18.161,12.239,0.712

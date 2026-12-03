@@ -1,0 +1,4 @@
+model,feature_set,h,best,mean_val_MAE,runner_up,runner_up_MAE,n_within_5pct,n_combinations,n_rows,tune_end,frozen_line
+svr,A,1,"C 10.0, epsilon 0.01, gamma 0.003",17.5890,"C 10.0, epsilon 0.001, gamma 0.003",17.6005,11,192,132,2021-12,"- h = 1: C 10.0, epsilon 0.01, gamma 0.003 (mean validation MAE 17.589; runner-up C 10.0, epsilon 0.001, gamma 0.003 at 17.601)"
+svr,A,3,"C 10.0, epsilon 0.1, gamma 0.001",22.7542,"C 10.0, epsilon 0.05, gamma 0.001",22.8131,8,192,130,2021-10,"- h = 3: C 10.0, epsilon 0.1, gamma 0.001 (mean validation MAE 22.754; runner-up C 10.0, epsilon 0.05, gamma 0.001 at 22.813)"
+svr,A,6,"C 10.0, epsilon 0.001, gamma 0.01",21.4420,"C 10.0, epsilon 0.003, gamma 0.01",21.4803,5,192,127,2021-07,"- h = 6: C 10.0, epsilon 0.001, gamma 0.01 (mean validation MAE 21.442; runner-up C 10.0, epsilon 0.003, gamma 0.01 at 21.480)"

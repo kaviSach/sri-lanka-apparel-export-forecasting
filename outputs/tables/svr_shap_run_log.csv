@@ -1,0 +1,18 @@
+item,value
+label,"exploratory, approximate (KernelSHAP), outside H3"
+model,"SVR h = 1 set A, frozen settings {'C': 10.0, 'epsilon': 0.01, 'gamma': 0.003}, fitted 2011-01 to 2021-12 (132 rows)"
+support vectors,130
+explained function,StandardScaler (training rows) + SVR + inverse target scaling; USD million
+explainer,"shap.KernelExplainer, shap 0.52.0, scikit-learn 1.9.1, identity link"
+background,"all_training_rows (132 rows, equal weights)"
+nsamples per row,2000
+l1_reg,False
+features,"12: EXP_APP_US_lag1, EXP_APP_US_lag3, EXP_APP_US_lag6, EXP_APP_US_lag12, EX_RATE, US_CLOTHING_RETAIL, US_EPU, OIL_PRICE, INF, D_COVID, D_CRISIS, Month (Month = group of the 11 month dummies)"
+rows explained,132 training (2011-01 to 2021-12) + 53 test (2022-01 to 2026-05)
+seeds,"main 42; repeats [1, 2, 3]; re-seeded per row with (seed, target month)"
+worker processes,3
+base value (USD million),167.601
+"timing check, seconds per row (3 rows, one process)",3.683
+projected time of the four runs on one process (s),2725.2
+background decision (recorded rule: k-means 50 only above two hours),all_training_rows
+wall time of the four runs on the worker processes (s),1199.1

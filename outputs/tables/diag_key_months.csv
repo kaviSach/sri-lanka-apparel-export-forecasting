@@ -1,0 +1,211 @@
+model,label,h,target,origin,forecast,actual,error,pct_error
+elastic_net,ElasticNet,1,2022-01,2021-12,186.712,214.460,-27.749,-12.939
+random_forest,Random Forest,1,2022-01,2021-12,184.512,214.460,-29.948,-13.964
+random_forest_B,Random Forest + textile imports,1,2022-01,2021-12,184.741,214.460,-29.719,-13.858
+seasonal_naive,Seasonal naive (benchmark),1,2022-01,2021-12,164.800,214.460,-49.660,-23.156
+svr,SVR,1,2022-01,2021-12,208.793,214.460,-5.667,-2.642
+xgboost,XGBoost,1,2022-01,2021-12,187.369,214.460,-27.091,-12.632
+xgboost_B,XGBoost + textile imports,1,2022-01,2021-12,175.040,214.460,-39.421,-18.381
+elastic_net,ElasticNet,3,2022-01,2021-10,174.880,214.460,-39.580,-18.456
+random_forest,Random Forest,3,2022-01,2021-10,181.477,214.460,-32.983,-15.380
+random_forest_B,Random Forest + textile imports,3,2022-01,2021-10,181.281,214.460,-33.179,-15.471
+seasonal_naive,Seasonal naive (benchmark),3,2022-01,2021-10,164.800,214.460,-49.660,-23.156
+svr,SVR,3,2022-01,2021-10,182.685,214.460,-31.775,-14.816
+xgboost,XGBoost,3,2022-01,2021-10,172.034,214.460,-42.426,-19.783
+xgboost_B,XGBoost + textile imports,3,2022-01,2021-10,169.781,214.460,-44.679,-20.833
+elastic_net,ElasticNet,6,2022-01,2021-07,183.590,214.460,-30.870,-14.394
+random_forest,Random Forest,6,2022-01,2021-07,177.361,214.460,-37.099,-17.299
+random_forest_B,Random Forest + textile imports,6,2022-01,2021-07,178.760,214.460,-35.700,-16.647
+seasonal_naive,Seasonal naive (benchmark),6,2022-01,2021-07,164.800,214.460,-49.660,-23.156
+svr,SVR,6,2022-01,2021-07,202.873,214.460,-11.587,-5.403
+xgboost,XGBoost,6,2022-01,2021-07,158.485,214.460,-55.975,-26.100
+xgboost_B,XGBoost + textile imports,6,2022-01,2021-07,156.379,214.460,-58.081,-27.083
+elastic_net,ElasticNet,1,2022-02,2022-01,191.189,205.250,-14.061,-6.851
+random_forest,Random Forest,1,2022-02,2022-01,200.578,205.250,-4.672,-2.276
+random_forest_B,Random Forest + textile imports,1,2022-02,2022-01,199.119,205.250,-6.131,-2.987
+seasonal_naive,Seasonal naive (benchmark),1,2022-02,2022-01,172.160,205.250,-33.090,-16.122
+svr,SVR,1,2022-02,2022-01,199.998,205.250,-5.252,-2.559
+xgboost,XGBoost,1,2022-02,2022-01,193.515,205.250,-11.735,-5.717
+xgboost_B,XGBoost + textile imports,1,2022-02,2022-01,201.044,205.250,-4.206,-2.049
+elastic_net,ElasticNet,3,2022-02,2021-11,172.437,205.250,-32.813,-15.987
+random_forest,Random Forest,3,2022-02,2021-11,179.307,205.250,-25.943,-12.640
+random_forest_B,Random Forest + textile imports,3,2022-02,2021-11,179.720,205.250,-25.530,-12.438
+seasonal_naive,Seasonal naive (benchmark),3,2022-02,2021-11,172.160,205.250,-33.090,-16.122
+svr,SVR,3,2022-02,2021-11,178.404,205.250,-26.846,-13.080
+xgboost,XGBoost,3,2022-02,2021-11,175.308,205.250,-29.942,-14.588
+xgboost_B,XGBoost + textile imports,3,2022-02,2021-11,178.086,205.250,-27.164,-13.235
+elastic_net,ElasticNet,6,2022-02,2021-08,185.229,205.250,-20.021,-9.754
+random_forest,Random Forest,6,2022-02,2021-08,186.840,205.250,-18.410,-8.970
+random_forest_B,Random Forest + textile imports,6,2022-02,2021-08,185.673,205.250,-19.577,-9.538
+seasonal_naive,Seasonal naive (benchmark),6,2022-02,2021-08,172.160,205.250,-33.090,-16.122
+svr,SVR,6,2022-02,2021-08,197.527,205.250,-7.723,-3.763
+xgboost,XGBoost,6,2022-02,2021-08,170.029,205.250,-35.221,-17.160
+xgboost_B,XGBoost + textile imports,6,2022-02,2021-08,168.382,205.250,-36.868,-17.963
+elastic_net,ElasticNet,1,2022-03,2022-02,196.771,181.810,14.961,8.229
+random_forest,Random Forest,1,2022-03,2022-02,200.456,181.810,18.646,10.256
+random_forest_B,Random Forest + textile imports,1,2022-03,2022-02,196.936,181.810,15.126,8.320
+seasonal_naive,Seasonal naive (benchmark),1,2022-03,2022-02,163.300,181.810,-18.510,-10.181
+svr,SVR,1,2022-03,2022-02,209.210,181.810,27.400,15.071
+xgboost,XGBoost,1,2022-03,2022-02,194.059,181.810,12.249,6.737
+xgboost_B,XGBoost + textile imports,1,2022-03,2022-02,194.653,181.810,12.843,7.064
+elastic_net,ElasticNet,3,2022-03,2021-12,174.221,181.810,-7.589,-4.174
+random_forest,Random Forest,3,2022-03,2021-12,176.912,181.810,-4.898,-2.694
+random_forest_B,Random Forest + textile imports,3,2022-03,2021-12,176.504,181.810,-5.306,-2.919
+seasonal_naive,Seasonal naive (benchmark),3,2022-03,2021-12,163.300,181.810,-18.510,-10.181
+svr,SVR,3,2022-03,2021-12,190.485,181.810,8.675,4.771
+xgboost,XGBoost,3,2022-03,2021-12,175.165,181.810,-6.645,-3.655
+xgboost_B,XGBoost + textile imports,3,2022-03,2021-12,171.729,181.810,-10.081,-5.545
+elastic_net,ElasticNet,6,2022-03,2021-09,187.600,181.810,5.790,3.185
+random_forest,Random Forest,6,2022-03,2021-09,179.022,181.810,-2.788,-1.534
+random_forest_B,Random Forest + textile imports,6,2022-03,2021-09,178.610,181.810,-3.200,-1.760
+seasonal_naive,Seasonal naive (benchmark),6,2022-03,2021-09,163.300,181.810,-18.510,-10.181
+svr,SVR,6,2022-03,2021-09,201.609,181.810,19.799,10.890
+xgboost,XGBoost,6,2022-03,2021-09,157.329,181.810,-24.481,-13.465
+xgboost_B,XGBoost + textile imports,6,2022-03,2021-09,154.604,181.810,-27.206,-14.964
+elastic_net,ElasticNet,1,2022-06,2022-05,199.665,231.380,-31.715,-13.707
+random_forest,Random Forest,1,2022-06,2022-05,186.898,231.380,-44.482,-19.225
+random_forest_B,Random Forest + textile imports,1,2022-06,2022-05,186.435,231.380,-44.945,-19.425
+seasonal_naive,Seasonal naive (benchmark),1,2022-06,2022-05,138.050,231.380,-93.330,-40.336
+svr,SVR,1,2022-06,2022-05,200.405,231.380,-30.975,-13.387
+xgboost,XGBoost,1,2022-06,2022-05,187.774,231.380,-43.606,-18.846
+xgboost_B,XGBoost + textile imports,1,2022-06,2022-05,186.292,231.380,-45.088,-19.487
+elastic_net,ElasticNet,3,2022-06,2022-03,166.726,231.380,-64.654,-27.943
+random_forest,Random Forest,3,2022-06,2022-03,144.124,231.380,-87.256,-37.711
+random_forest_B,Random Forest + textile imports,3,2022-06,2022-03,137.889,231.380,-93.491,-40.406
+seasonal_naive,Seasonal naive (benchmark),3,2022-06,2022-03,138.050,231.380,-93.330,-40.336
+svr,SVR,3,2022-06,2022-03,180.339,231.380,-51.041,-22.059
+xgboost,XGBoost,3,2022-06,2022-03,158.394,231.380,-72.986,-31.544
+xgboost_B,XGBoost + textile imports,3,2022-06,2022-03,151.440,231.380,-79.940,-34.549
+elastic_net,ElasticNet,6,2022-06,2021-12,177.743,231.380,-53.637,-23.181
+random_forest,Random Forest,6,2022-06,2021-12,143.993,231.380,-87.387,-37.768
+random_forest_B,Random Forest + textile imports,6,2022-06,2021-12,142.795,231.380,-88.585,-38.286
+seasonal_naive,Seasonal naive (benchmark),6,2022-06,2021-12,138.050,231.380,-93.330,-40.336
+svr,SVR,6,2022-06,2021-12,166.329,231.380,-65.051,-28.114
+xgboost,XGBoost,6,2022-06,2021-12,151.587,231.380,-79.793,-34.486
+xgboost_B,XGBoost + textile imports,6,2022-06,2021-12,151.316,231.380,-80.064,-34.603
+elastic_net,ElasticNet,1,2023-01,2022-12,193.687,162.220,31.467,19.398
+random_forest,Random Forest,1,2023-01,2022-12,196.046,162.220,33.826,20.852
+random_forest_B,Random Forest + textile imports,1,2023-01,2022-12,193.655,162.220,31.435,19.378
+seasonal_naive,Seasonal naive (benchmark),1,2023-01,2022-12,214.460,162.220,52.240,32.203
+svr,SVR,1,2023-01,2022-12,186.558,162.220,24.338,15.003
+xgboost,XGBoost,1,2023-01,2022-12,202.291,162.220,40.071,24.702
+xgboost_B,XGBoost + textile imports,1,2023-01,2022-12,199.685,162.220,37.465,23.095
+elastic_net,ElasticNet,3,2023-01,2022-10,192.988,162.220,30.768,18.967
+random_forest,Random Forest,3,2023-01,2022-10,194.651,162.220,32.431,19.992
+random_forest_B,Random Forest + textile imports,3,2023-01,2022-10,194.180,162.220,31.960,19.701
+seasonal_naive,Seasonal naive (benchmark),3,2023-01,2022-10,214.460,162.220,52.240,32.203
+svr,SVR,3,2023-01,2022-10,184.129,162.220,21.909,13.506
+xgboost,XGBoost,3,2023-01,2022-10,201.859,162.220,39.639,24.435
+xgboost_B,XGBoost + textile imports,3,2023-01,2022-10,206.883,162.220,44.663,27.533
+elastic_net,ElasticNet,6,2023-01,2022-07,218.282,162.220,56.062,34.559
+random_forest,Random Forest,6,2023-01,2022-07,199.770,162.220,37.550,23.148
+random_forest_B,Random Forest + textile imports,6,2023-01,2022-07,202.536,162.220,40.316,24.852
+seasonal_naive,Seasonal naive (benchmark),6,2023-01,2022-07,214.460,162.220,52.240,32.203
+svr,SVR,6,2023-01,2022-07,139.071,162.220,-23.149,-14.270
+xgboost,XGBoost,6,2023-01,2022-07,206.221,162.220,44.001,27.124
+xgboost_B,XGBoost + textile imports,6,2023-01,2022-07,206.287,162.220,44.067,27.165
+elastic_net,ElasticNet,1,2023-02,2023-01,187.749,156.120,31.629,20.259
+random_forest,Random Forest,1,2023-02,2023-01,183.838,156.120,27.718,17.755
+random_forest_B,Random Forest + textile imports,1,2023-02,2023-01,181.544,156.120,25.424,16.285
+seasonal_naive,Seasonal naive (benchmark),1,2023-02,2023-01,205.250,156.120,49.130,31.469
+svr,SVR,1,2023-02,2023-01,171.468,156.120,15.348,9.831
+xgboost,XGBoost,1,2023-02,2023-01,182.413,156.120,26.293,16.841
+xgboost_B,XGBoost + textile imports,1,2023-02,2023-01,177.469,156.120,21.349,13.675
+elastic_net,ElasticNet,3,2023-02,2022-11,188.589,156.120,32.469,20.797
+random_forest,Random Forest,3,2023-02,2022-11,183.489,156.120,27.369,17.531
+random_forest_B,Random Forest + textile imports,3,2023-02,2022-11,182.318,156.120,26.198,16.781
+seasonal_naive,Seasonal naive (benchmark),3,2023-02,2022-11,205.250,156.120,49.130,31.469
+svr,SVR,3,2023-02,2022-11,179.238,156.120,23.118,14.808
+xgboost,XGBoost,3,2023-02,2022-11,177.261,156.120,21.141,13.542
+xgboost_B,XGBoost + textile imports,3,2023-02,2022-11,192.917,156.120,36.797,23.570
+elastic_net,ElasticNet,6,2023-02,2022-08,234.977,156.120,78.857,50.511
+random_forest,Random Forest,6,2023-02,2022-08,203.475,156.120,47.355,30.333
+random_forest_B,Random Forest + textile imports,6,2023-02,2022-08,202.626,156.120,46.506,29.789
+seasonal_naive,Seasonal naive (benchmark),6,2023-02,2022-08,205.250,156.120,49.130,31.469
+svr,SVR,6,2023-02,2022-08,137.469,156.120,-18.651,-11.947
+xgboost,XGBoost,6,2023-02,2022-08,203.576,156.120,47.456,30.397
+xgboost_B,XGBoost + textile imports,6,2023-02,2022-08,204.785,156.120,48.665,31.172
+elastic_net,ElasticNet,1,2023-03,2023-02,176.003,151.720,24.283,16.005
+random_forest,Random Forest,1,2023-03,2023-02,163.465,151.720,11.745,7.741
+random_forest_B,Random Forest + textile imports,1,2023-03,2023-02,165.970,151.720,14.250,9.392
+seasonal_naive,Seasonal naive (benchmark),1,2023-03,2023-02,181.810,151.720,30.090,19.833
+svr,SVR,1,2023-03,2023-02,164.316,151.720,12.596,8.302
+xgboost,XGBoost,1,2023-03,2023-02,173.128,151.720,21.408,14.110
+xgboost_B,XGBoost + textile imports,1,2023-03,2023-02,171.452,151.720,19.732,13.005
+elastic_net,ElasticNet,3,2023-03,2022-12,184.031,151.720,32.311,21.297
+random_forest,Random Forest,3,2023-03,2022-12,190.499,151.720,38.779,25.560
+random_forest_B,Random Forest + textile imports,3,2023-03,2022-12,191.360,151.720,39.640,26.127
+seasonal_naive,Seasonal naive (benchmark),3,2023-03,2022-12,181.810,151.720,30.090,19.833
+svr,SVR,3,2023-03,2022-12,181.495,151.720,29.775,19.625
+xgboost,XGBoost,3,2023-03,2022-12,185.875,151.720,34.155,22.512
+xgboost_B,XGBoost + textile imports,3,2023-03,2022-12,194.866,151.720,43.146,28.438
+elastic_net,ElasticNet,6,2023-03,2022-09,211.091,151.720,59.371,39.132
+random_forest,Random Forest,6,2023-03,2022-09,198.700,151.720,46.980,30.965
+random_forest_B,Random Forest + textile imports,6,2023-03,2022-09,200.967,151.720,49.247,32.459
+seasonal_naive,Seasonal naive (benchmark),6,2023-03,2022-09,181.810,151.720,30.090,19.833
+svr,SVR,6,2023-03,2022-09,128.970,151.720,-22.750,-14.994
+xgboost,XGBoost,6,2023-03,2022-09,196.309,151.720,44.589,29.389
+xgboost_B,XGBoost + textile imports,6,2023-03,2022-09,195.985,151.720,44.265,29.175
+elastic_net,ElasticNet,1,2025-04,2025-03,142.571,121.890,20.681,16.967
+random_forest,Random Forest,1,2025-04,2025-03,159.444,121.890,37.554,30.810
+random_forest_B,Random Forest + textile imports,1,2025-04,2025-03,159.000,121.890,37.110,30.445
+seasonal_naive,Seasonal naive (benchmark),1,2025-04,2025-03,114.100,121.890,-7.790,-6.391
+svr,SVR,1,2025-04,2025-03,136.960,121.890,15.070,12.364
+xgboost,XGBoost,1,2025-04,2025-03,156.261,121.890,34.371,28.198
+xgboost_B,XGBoost + textile imports,1,2025-04,2025-03,158.093,121.890,36.203,29.702
+elastic_net,ElasticNet,3,2025-04,2025-01,143.186,121.890,21.296,17.471
+random_forest,Random Forest,3,2025-04,2025-01,155.484,121.890,33.594,27.561
+random_forest_B,Random Forest + textile imports,3,2025-04,2025-01,156.758,121.890,34.868,28.606
+seasonal_naive,Seasonal naive (benchmark),3,2025-04,2025-01,114.100,121.890,-7.790,-6.391
+svr,SVR,3,2025-04,2025-01,144.137,121.890,22.247,18.252
+xgboost,XGBoost,3,2025-04,2025-01,156.340,121.890,34.450,28.263
+xgboost_B,XGBoost + textile imports,3,2025-04,2025-01,156.423,121.890,34.533,28.332
+elastic_net,ElasticNet,6,2025-04,2024-10,147.643,121.890,25.753,21.128
+random_forest,Random Forest,6,2025-04,2024-10,160.699,121.890,38.809,31.840
+random_forest_B,Random Forest + textile imports,6,2025-04,2024-10,160.081,121.890,38.191,31.332
+seasonal_naive,Seasonal naive (benchmark),6,2025-04,2024-10,114.100,121.890,-7.790,-6.391
+svr,SVR,6,2025-04,2024-10,143.260,121.890,21.370,17.532
+xgboost,XGBoost,6,2025-04,2024-10,163.034,121.890,41.144,33.755
+xgboost_B,XGBoost + textile imports,6,2025-04,2024-10,163.129,121.890,41.239,33.833
+elastic_net,ElasticNet,1,2025-05,2025-04,132.195,129.990,2.205,1.696
+random_forest,Random Forest,1,2025-05,2025-04,129.602,129.990,-0.388,-0.299
+random_forest_B,Random Forest + textile imports,1,2025-05,2025-04,136.055,129.990,6.065,4.665
+seasonal_naive,Seasonal naive (benchmark),1,2025-05,2025-04,140.660,129.990,10.670,8.208
+svr,SVR,1,2025-05,2025-04,123.353,129.990,-6.637,-5.106
+xgboost,XGBoost,1,2025-05,2025-04,134.791,129.990,4.801,3.694
+xgboost_B,XGBoost + textile imports,1,2025-05,2025-04,134.148,129.990,4.158,3.199
+elastic_net,ElasticNet,3,2025-05,2025-02,146.157,129.990,16.167,12.437
+random_forest,Random Forest,3,2025-05,2025-02,157.799,129.990,27.809,21.393
+random_forest_B,Random Forest + textile imports,3,2025-05,2025-02,152.153,129.990,22.162,17.049
+seasonal_naive,Seasonal naive (benchmark),3,2025-05,2025-02,140.660,129.990,10.670,8.208
+svr,SVR,3,2025-05,2025-02,142.052,129.990,12.062,9.279
+xgboost,XGBoost,3,2025-05,2025-02,154.733,129.990,24.743,19.034
+xgboost_B,XGBoost + textile imports,3,2025-05,2025-02,149.564,129.990,19.574,15.058
+elastic_net,ElasticNet,6,2025-05,2024-11,148.712,129.990,18.722,14.402
+random_forest,Random Forest,6,2025-05,2024-11,152.014,129.990,22.024,16.943
+random_forest_B,Random Forest + textile imports,6,2025-05,2024-11,154.109,129.990,24.119,18.554
+seasonal_naive,Seasonal naive (benchmark),6,2025-05,2024-11,140.660,129.990,10.670,8.208
+svr,SVR,6,2025-05,2024-11,145.203,129.990,15.213,11.703
+xgboost,XGBoost,6,2025-05,2024-11,161.998,129.990,32.007,24.623
+xgboost_B,XGBoost + textile imports,6,2025-05,2024-11,162.715,129.990,32.725,25.175
+elastic_net,ElasticNet,1,2025-08,2025-07,176.288,211.320,-35.032,-16.578
+random_forest,Random Forest,1,2025-08,2025-07,174.808,211.320,-36.512,-17.278
+random_forest_B,Random Forest + textile imports,1,2025-08,2025-07,174.686,211.320,-36.634,-17.336
+seasonal_naive,Seasonal naive (benchmark),1,2025-08,2025-07,209.400,211.320,-1.920,-0.909
+svr,SVR,1,2025-08,2025-07,171.667,211.320,-39.653,-18.765
+xgboost,XGBoost,1,2025-08,2025-07,177.914,211.320,-33.406,-15.808
+xgboost_B,XGBoost + textile imports,1,2025-08,2025-07,178.178,211.320,-33.142,-15.683
+elastic_net,ElasticNet,3,2025-08,2025-05,167.425,211.320,-43.895,-20.772
+random_forest,Random Forest,3,2025-08,2025-05,172.543,211.320,-38.777,-18.350
+random_forest_B,Random Forest + textile imports,3,2025-08,2025-05,173.265,211.320,-38.055,-18.008
+seasonal_naive,Seasonal naive (benchmark),3,2025-08,2025-05,209.400,211.320,-1.920,-0.909
+svr,SVR,3,2025-08,2025-05,163.766,211.320,-47.554,-22.503
+xgboost,XGBoost,3,2025-08,2025-05,172.137,211.320,-39.183,-18.542
+xgboost_B,XGBoost + textile imports,3,2025-08,2025-05,168.888,211.320,-42.431,-20.079
+elastic_net,ElasticNet,6,2025-08,2025-02,171.388,211.320,-39.932,-18.897
+random_forest,Random Forest,6,2025-08,2025-02,170.222,211.320,-41.098,-19.448
+random_forest_B,Random Forest + textile imports,6,2025-08,2025-02,170.502,211.320,-40.818,-19.316
+seasonal_naive,Seasonal naive (benchmark),6,2025-08,2025-02,209.400,211.320,-1.920,-0.909
+svr,SVR,6,2025-08,2025-02,168.128,211.320,-43.192,-20.439
+xgboost,XGBoost,6,2025-08,2025-02,190.242,211.320,-21.078,-9.974
+xgboost_B,XGBoost + textile imports,6,2025-08,2025-02,190.278,211.320,-21.042,-9.957

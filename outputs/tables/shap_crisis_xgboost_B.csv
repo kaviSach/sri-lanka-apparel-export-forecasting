@@ -1,0 +1,14 @@
+model,regime,regime_label,source,n_months,feature,group,mean_abs_shap,mean_shap,share_pct,rank_all,rank_macro
+XGBoost h = 1 set B,crisis,Crisis (2022-2023),"out-of-sample (test rows, fixed model)",24,EXP_APP_US_lag1,target lag,13.0154,0.4836,30.8545,1,
+XGBoost h = 1 set B,crisis,Crisis (2022-2023),"out-of-sample (test rows, fixed model)",24,EXP_APP_US_lag3,target lag,0.4932,-0.2624,1.1693,10,
+XGBoost h = 1 set B,crisis,Crisis (2022-2023),"out-of-sample (test rows, fixed model)",24,EXP_APP_US_lag6,target lag,1.4467,1.0809,3.4297,8,
+XGBoost h = 1 set B,crisis,Crisis (2022-2023),"out-of-sample (test rows, fixed model)",24,EXP_APP_US_lag12,target lag,7.8304,4.5645,18.5627,3,
+XGBoost h = 1 set B,crisis,Crisis (2022-2023),"out-of-sample (test rows, fixed model)",24,EX_RATE,macro,0.4780,-0.4780,1.1332,11,5.0000
+XGBoost h = 1 set B,crisis,Crisis (2022-2023),"out-of-sample (test rows, fixed model)",24,US_CLOTHING_RETAIL,macro,8.3707,8.3707,19.8436,2,1.0000
+XGBoost h = 1 set B,crisis,Crisis (2022-2023),"out-of-sample (test rows, fixed model)",24,US_EPU,macro,1.5396,-0.6859,3.6499,7,3.0000
+XGBoost h = 1 set B,crisis,Crisis (2022-2023),"out-of-sample (test rows, fixed model)",24,OIL_PRICE,macro,3.8246,3.8246,9.0666,4,2.0000
+XGBoost h = 1 set B,crisis,Crisis (2022-2023),"out-of-sample (test rows, fixed model)",24,INF,macro,0.9307,-0.6429,2.2064,9,4.0000
+XGBoost h = 1 set B,crisis,Crisis (2022-2023),"out-of-sample (test rows, fixed model)",24,TEXTILE_IMPORTS_m2,extension,1.6155,-1.2676,3.8298,6,
+XGBoost h = 1 set B,crisis,Crisis (2022-2023),"out-of-sample (test rows, fixed model)",24,D_COVID,dummy,0.0000,0.0000,0.0000,12,
+XGBoost h = 1 set B,crisis,Crisis (2022-2023),"out-of-sample (test rows, fixed model)",24,D_CRISIS,dummy,0.0000,0.0000,0.0000,13,
+XGBoost h = 1 set B,crisis,Crisis (2022-2023),"out-of-sample (test rows, fixed model)",24,Month,calendar,2.6383,-0.1746,6.2543,5,
